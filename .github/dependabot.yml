@@ -8,9 +8,9 @@ updates:
 - package-ecosystem: "composer" # See documentation for possible values
   directory: "/" # Location of package manifests
   schedule:
-    interval: monthly
+    interval: quarterly
   versioning-strategy: "increase"
 - package-ecosystem: "github-actions"
   directory: "/"
   schedule:
-    interval: daily
+    interval: monthly
